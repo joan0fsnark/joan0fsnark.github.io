@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
   // Paste your Base64 encoded strings here.
   const encodedEmail = "aGVsbG9AcGl4ZWx3aGlzay5jb20="; // Replace with your encoded email
-  const encodedPhone = "NTEwLTkwOC0wNjMx";       // Replace with your encoded phone number
+  const encodedPhone = "NDE1LTU4MC0xNTc0";       // Replace with your encoded phone number
 
   // Find the email element on the page.
   const emailElement = document.getElementById('email');
