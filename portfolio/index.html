@@ -14,14 +14,49 @@
 <link rel="canonical" href="https://pixelandwhisk.com/portfolio/">
 <script>
 if (location.hostname === 'pixelandwhisk.com' || location.hostname === 'www.pixelandwhisk.com') {
-  const tag = document.createElement('script');
-  tag.async = true;
-  tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-C6CHXWQLJM';
-  document.head.append(tag);
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){ window.dataLayer.push(arguments); }
-  gtag('js', new Date());
-  gtag('config', 'G-C6CHXWQLJM');
+  const key = 'pw.analytics.off';
+  const mode = new URLSearchParams(location.search).get('pw_tracking');
+  let disabled = mode === 'off';
+  try {
+    if (mode === 'off') localStorage.setItem(key, '1');
+    if (mode === 'on') localStorage.removeItem(key);
+    disabled = localStorage.getItem(key) === '1';
+    if (mode === 'off' || mode === 'on') {
+      history.replaceState(null, '', location.pathname + location.hash);
+      document.addEventListener('DOMContentLoaded', () => {
+        const notice = document.createElement('p');
+        notice.setAttribute('role', 'status');
+        notice.style.cssText = 'position:fixed;bottom:1rem;left:1rem;right:1rem;padding:1rem;background:white;color:#13273b;z-index:99999;text-align:center';
+        notice.textContent = 'Pixel & Whisk analytics ' + (disabled ? 'disabled' : 'enabled') + ' in this browser. ';
+        const close = document.createElement('button');
+        close.textContent = 'Dismiss';
+        close.onclick = () => notice.remove();
+        notice.append(close);
+        document.body.append(notice);
+      });
+    }
+  } catch {
+    if (mode === 'off' || mode === 'on') alert('Browser storage unavailable. Your preference could not be saved.');
+  }
+  if (!disabled) {
+    const track = name => gtag('event', name, {send_to: 'G-C6CHXWQLJM'});
+    document.addEventListener('click', event => {
+      const link = event.target.closest('a[href]');
+      if (link?.protocol === 'mailto:') track('email_click');
+      if (link?.protocol === 'tel:') track('phone_click');
+    }, true);
+    document.addEventListener('submit', event => {
+      if (event.target.matches('dialog form') && event.target.querySelector('[type="submit"]')?.textContent.includes('Open Email Draft')) track('inquiry_draft');
+    }, true);
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-C6CHXWQLJM';
+    document.head.append(tag);
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ window.dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-C6CHXWQLJM');
+  }
 }
 </script>
 </head>
