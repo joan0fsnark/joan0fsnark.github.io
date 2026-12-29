@@ -1,398 +1,168 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-C6CHXWQLJM"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-C6CHXWQLJM');
-    </script>
-  <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description"
-    content="Engaging, hands-on STEAM courses in San Francisco. Pixel & Whisk offers fun coding, game design, and culinary science classes for kids. Stop watching, start creating!" />
-
-  <title>Pixel & Whisk | Kids' Coding & Cooking Classes in San Francisco</title>
-
-  <link href="https://fonts.googleapis.com/css?family=Lato:700|Montserrat:400,600" rel="stylesheet" />
-<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">  <link rel="stylesheet" href="css/font-awesome.min.css" />
-  <link type="text/css" rel="stylesheet" href="css/style.css" />
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/v4-shims.min.js"></script>
-  <script src="./js/obfuscate.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fffbf1">
+<title>Pixel &amp; Whisk | $40/hr Home Tech Help in San Francisco</title>
+<meta name="description" content="Get home Wi-Fi, computer, device, and smart home help from Alena in San Francisco for $40/hr. Also offering organizing, cooking, baking, events, and classes.">
+<link rel="canonical" href="https://pixelandwhisk.com/">
+<link rel="icon" href="logo.svg">
+<link rel="preload" href="tech.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script defer src="pricing.js"></script>
+<script defer src="app.js"></script>
+<script>
+if (location.hostname === 'pixelandwhisk.com' || location.hostname === 'www.pixelandwhisk.com') {
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-C6CHXWQLJM';
+  document.head.append(tag);
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ window.dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-C6CHXWQLJM');
+}
+</script>
 </head>
-
-<body>
-  <header id="header">
-    <div class="container">
-      <div class="navbar-header">
-        <div class="navbar-brand">
-          <a class="logo" href="index.html" aria-label="Click to go to the Pixel & Whisk homepage">
-            <img src="./img/logo.png" alt="Pixel & Whisk logo" />
-          </a>
-        </div>
-        <button class="navbar-toggle" aria-label="Toggle navigation">
-          <span></span>
-        </button>
-      </div>
-
-      <nav id="nav">
-        <ul class="main-menu nav navbar-nav navbar-right">
-          <li><a href="index.html" aria-label="Home page">Home</a></li>
-          <li><a href="#about" aria-label="About us section">About</a></li>
-          <li><a href="#courses" aria-label="Courses section">Kids' Courses</a></li>
-          <li><a href="culinary.html" aria-label="Culinary Services page">Culinary</a></li>
-          <li><a href="#contact" aria-label="Contact us">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <div id="home" class="hero-area">
-    <div class="bg-image bg-parallax overlay" style="background-image: url('./img/heart-binaryc.png')"
-      aria-hidden="true">
-    </div>
-    <div class="home-wrapper">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-12">
-              <h1 class="white-text">Stop Watching, Start Creating.</h1>
-              <p class="lead white-text">Engaging, hands-on courses in coding, game design, and culinary science that turn curiosity into skill.</p>
-              <a class="main-button icon-button" href="#courses">Explore Kids' Courses</a>
-              <a class="secondary-button" href="culinary.html">Explore Culinary Services</a>
-              <div class="intro-offer">
-                  <h3>Not Sure Where to Start?</h3>
-                  <p>Try a <strong>Taster Class</strong>! For just <strong>$15</strong>, your child can join a 45-minute introductory session to experience the fun of creating. It's the perfect way to turn curiosity into a new passion.</p>
-                  <p><em>Limited spots available!</em></p>
-                  <a class="main-button" href="#contact">Reserve a Spot</a>
-              </div>
-            </div>
-        </div>
-      </div>
-    </div>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" style="width:0;height:0;position:absolute" aria-hidden="true">
+<symbol id="mail" viewBox="0 0 20 16"><path fill="currentColor" d="M0 0h20v16H0z"/><path fill="#fff9ef" d="M2 2h16v12H2z"/><path fill="currentColor" d="M2 3h2v2h2v2h2v2h4V7h2V5h2V3h2v3h-2v2h-2v2h-2v1H8v-1H6V8H4V6H2z"/></symbol>
+<symbol id="star" viewBox="0 0 19 18"><path fill="currentColor" d="M8 0h3v3h2v2h6v4h-2v2h-2v3h1v4h-4v-2H7v2H3v-4h1v-3H2V9H0V5h6V3h2z"/><path fill="#ffca3b" d="M9 2h1v2h1v3h6v1h-2v2h-2v3h1v3h-1v-2H6v2H5v-3h1v-3H4V8H2V7h6V4h1z"/><path fill="white" d="M6 7h3v1H6z"/></symbol>
+<symbol id="pin" viewBox="0 0 16 20"><path fill="#14213e" d="M5 0h6v2h3v2h2v7h-2v3h-2v2h-2v3H6v-3H4v-2H2v-3H0V4h2V2h3Z"/><path fill="#ff564c" d="M5 2h6v2h3v7h-2v2h-2v2H9v2H7v-2H6v-2H4v-2H2V4h3z"/><path fill="#fffbf1" d="M6 5h4v5H6z"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a href="#top" class="brand"><img src="logo.svg" alt="" width="48" height="44">Pixel &amp; Whisk</a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#classes" class="class-link">Classes</a><a class="wide" href="#about">About</a><a href="portfolio/">Portfolio</a><button type="button" class="btn" data-inquiry=""><svg aria-hidden="true"><use href="#mail"/></svg>Contact</button></nav>
+</div></header>
+<main>
+<section class="hero" id="tech">
+<div class="wrap"><div class="intro">
+<p class="place"><svg aria-hidden="true"><use href="#pin"/></svg>San Francisco, CA</p>
+<h1><img src="heading.svg" alt="Home Tech Help"></h1>
+<p class="lede">Spotty Wi-Fi? New computer? I’ll help you set up your devices, connect your smart home, and make sense of it all.</p>
+<div class="actions"><strong>$40<span>/hr</span></strong><button class="btn" data-inquiry="Home Tech Help">Request Tech Help</button></div>
+<div class="options"><button class="under" data-service="tech">What’s Included?</button><button class="under" id="compare" aria-haspopup="dialog">Compare Rates</button></div>
+</div></div>
+</section>
+<section aria-label="Background Checks and Certification" class="credentials" id="credentials">
+<div class="wrap">
+  <div class="credential">
+    <svg viewBox="0 0 22 24" aria-hidden="true">
+      <path fill="currentColor" d="M9 0h4v2h5v2h4v10h-2v3h-2v2h-3v2h-2v2H9v-2H7v-2H4v-2H2v-3H0V4h4V2h5z"/>
+      <path fill="#51dad3" d="M9 2h4v2h5v2h2v8h-2v2h-2v2h-3v2H9v-2H6v-2H4v-2H2V6h2V4h5z"/>
+      <path fill="#fff" d="M4 6h4v2H6v4H4z"/>
+      <path fill="currentColor" d="M6 11h2v2h2v-2h2V9h2V7h2v4h-2v2h-2v2h-2v2H8v-2H6z"/>
+    </svg>
+    <div><h2>Live Scan Background Checks</h2>
+    <p>I undergo periodic Live Scan fingerprint checks as a K–12 teacher. My most recent check was in <strong><time datetime="2026-09">September 2026</time></strong>.</p></div>
   </div>
-
-  <div id="about" class="section">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-9">
-          <div class="section-header">
-            <h2>Where Curiosity, Code, and Culinary Arts Meet in San Francisco</h2>
-            <h4>Our Mission: To Build the Future, One "Aha!" Moment at a Time.</h4>
-                <p>At Pixel & Whisk, we know that the best creations —- whether in the kitchen or in code -— start with the right ingredients. Our mission is to provide the perfect recipe for young innovators to thrive.</p>
-                <p>We start with a foundation of hands-on learning, where every project is a chance to get creative and build something real. We mix in a generous amount of personalized support, ensuring every student feels seen, heard, and empowered to learn at their own pace. Finally, we sprinkle in a ton of fun, creating a welcoming space where curiosity is the main course.</p>
-                <p>By perfecting this recipe, we're not just teaching tech skills; we're breaking down barriers and building a more inclusive future. We're dedicated to opening doors so that every student has the chance to discover their passion and become a confident, creative problem-solver.</p>
-            </div>
-          <div class="feature">
-            <h4>Bio</h4>
-            <img class="feature-img" src="./img/bio-pic.jpg" alt="A photo of Alena, the instructor at Pixel & Whisk, smiling in a kitchen." />
-            <p>What do a perfect plate of pasta and a brilliant video game have in common? They both start with a dash of creativity, a pinch of logic, and an expert guide who makes the process exciting.</p>
-            <p>For Alena, the journey from managing boutique hotels in Italy to building worlds in code wasn’t a career change -— it was a new way to express a lifelong passion for creation. Raised in a family of engineers and creators, she was tinkering with tech from a young age. But it was her time in the hospitality world that taught her the most important lesson: the best recipes, like the best code, are brought to life with joy and hands-on guidance.</p>
-            <p>Today, Alena combines the precision of a chef with the playful spirit of a gamer to create a one-of-a-kind learning experience. Her classes are more than just tutorials; they are creative labs where students feel safe to experiment, empowered to build, and thrilled to see their ideas come to life. It's this unique blend of structure and spark that has made Alena a favorite among students, parents, and fellow educators alike, as she nurtures the next generation of curious minds and confident creators.</p>
-            <p>If you're interested in learning more about Alena's background and experience, her full resume can be found via her <a href="https://www.linkedin.com/in/alenajd/" target="_blank" rel="noreferrer noopener">LinkedIn profile</a>.</p>
-            <a class="main-button icon-button" href="https://www.linkedin.com/in/alenajd/" target="_blank" rel="noreferrer noopener" aria-label="Learn more about Alena">Learn More</a>
-          </div>
-        </div>
-
-        <div class="col-md-3">
-          <div class="about-img">
-            <img src="./img/sidebar-collage.png" alt="A collage of students engaged in technology projects." />
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div id="courses" class="section">
-    <div class="container">
-      <div class="row">
-        <div class="section-header text-center">
-          <h2>San Francisco Kids' Classes: Coding, Game Design, & Culinary Science</h2>
-          <p class="lead">What sparks your curiosity today? Dive into these cutting-edge technologies and discover new
-            skills and possibilities!</p>
-        </div>
-      </div>
-
-      <div id="courses-wrapper" class="row">
-
-        <div class="col-md-4 col-sm-6 col-xs-12">
-            <div class="course">
-              <a href="#" class="course-img">
-                <img src="./img/scratch.png" alt="Screenshot of the Scratch block-based coding platform interface" />
-              </a>
-              <div class="course-body">
-                <h3 class="course-title"><a href="#">Block Coding in Scratch</a></h3>
-                <div class="course-details">
-                  <span><i class="fa fa-users"></i> Ages 8-10</span>
-                  <span><i class="fa fa-level-up"></i> Beginner</span>
-                </div>
-                <p>Scratch is an entry-level language that teaches coding fundamentals using predefined blocks, perfect for young creators.</p>
-              </div>
-            </div>
-        </div>
-
-        <div class="col-md-4 col-sm-6 col-xs-12">
-          <div class="course">
-            <a href="#" class="course-img">
-              <img src="./img/roblox-studio.png" alt="Screenshot of Roblox Studio game design interface" />
-            </a>
-            <div class="course-body">
-              <h3 class="course-title"><a href="#">Roblox Game Design</a></h3>
-              <div class="course-details">
-                <span><i class="fa fa-users"></i> Ages 10-14</span>
-                <span><i class="fa fa-level-up"></i> Beginner</span>
-              </div>
-              <p>Design and create interactive games in Roblox using the Lua scripting language, covering game
-                mechanics and UI design.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-4 col-sm-6 col-xs-12">
-            <div class="course">
-              <a href="#" class="course-img">
-                <img src="./img/python.png" alt="Colorful, stylized Python programming language logo" />
-              </a>
-              <div class="course-body">
-                <h3 class="course-title"><a href="#">Python 101</a></h3>
-                <div class="course-details">
-                  <span><i class="fa fa-users"></i> Ages 11+</span>
-                  <span><i class="fa fa-level-up"></i> Intermediate</span>
-                </div>
-                <p>An introductory course on the basics of Python programming, including variables, functions, and input/output operations.</p>
-              </div>
-            </div>
-        </div>
-
-        <div class="col-md-4 col-sm-6 col-xs-12">
-            <div class="course">
-              <a href="#" class="course-img">
-                <img src="./img/webdev.png" alt="Screenshot of HTML and CSS code in a text editor" />
-              </a>
-              <div class="course-body">
-                <h3 class="course-title"><a href="#">Intro to Web Development</a></h3>
-                <div class="course-details">
-                  <span><i class="fa fa-users"></i> Ages 12+</span>
-                  <span><i class="fa fa-level-up"></i> Intermediate</span>
-                </div>
-                <p>Learn to build and style websites from scratch using HTML, CSS, and basic JavaScript with real-world applications.</p>
-              </div>
-            </div>
-          </div>
-
-        <div class="col-md-4 col-sm-6 col-xs-12">
-          <div class="course">
-            <a href="#" class="course-img">
-              <img src="./img/vr-cospaces.png" alt="Screenshot of CoSpaces 3D and VR creation interface" />
-            </a>
-            <div class="course-body">
-              <h3 class="course-title"><a href="#">VR Adventures: Game & World Design</a></h3>
-              <div class="course-details">
-                <span><i class="fa fa-users"></i> Ages 12-15</span>
-                <span><i class="fa fa-level-up"></i> Intermediate</span>
-              </div>
-              <p>Create immersive VR experiences and games using CoSpaces, introducing 3D modeling, animation, and
-                interactive design.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-4 col-sm-6 col-xs-12">
-          <div class="course">
-            <a href="#" class="course-img">
-              <img src="./img/rpi.png" alt="A Raspberry Pi micro-computer with attached wires and electronic components" />
-            </a>
-            <div class="course-body">
-              <h3 class="course-title"><a href="#">DIY Gadgets with Raspberry Pi</a></h3>
-              <div class="course-details">
-                <span><i class="fa fa-users"></i> Ages 11+</span>
-                <span><i class="fa fa-level-up"></i> Advanced</span>
-              </div>
-              <p>Go beyond the screen and build real-world smart gadgets! This course teaches students how to combine simple electronics and Python code on the Raspberry Pi to create custom projects.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-4 col-sm-6 col-xs-12">
-          <div class="course">
-              <a href="#" class="course-img">
-              <img src="./img/kids-cooking.png" alt="A vibrant vector illustration of diverse children happily participating in a cooking class." />
-              </a>
-              <div class="course-body">
-                  <h3 class="course-title"><a href="#">Little Chefs: Culinary Science</a></h3>
-                      <div class="course-details">
-                          <span><i class="fa fa-users"></i> Ages 5+</span>
-                          <span><i class="fa fa-level-up"></i> Any Skill Level!</span>
-                      </div>
-                      <p>From pizza science to dessert decorating, young chefs will learn kitchen safety and basic culinary skills in a fun, hands-on environment.</p>
-              </div>
-          </div>
-        </div>
-
-        <div class="col-md-4 col-sm-6 col-xs-12">
-          <div class="course">
-              <a href="#" class="course-img">
-              <img src="./img/steam.png" alt="A fun vector illustration of diverse children excitedly conducting hands-on science experiments." />
-              </a>
-                  <div class="course-body">
-                      <h3 class="course-title"><a href="#">Curiosity Club: Awesome Science</a></h3>
-                          <div class="course-details">
-                              <span><i class="fa fa-users"></i> Ages 6+</span>
-                              <span><i class="fa fa-level-up"></i> All Skill Levels!</span>
-                          </div>
-                              <p>Get ready to mix, build, and launch! This course brings science to life with exciting, hands-on experiments, from erupting volcanoes to homemade slime.</p>
-                  </div>
-          </div>
-        </div>
-
-        <div class="col-md-4 col-sm-6 col-xs-12">
-          <div class="course">
-              <a href="#" class="course-img">
-              <img src="./img/digital-entrepreneur.png" alt="A young student sketching out a business idea on a tablet for a digital business course." />
-              </a>
-              <div class="course-body">
-                  <h3 class="course-title"><a href="#">Future Founders: Digital Business</a></h3>
-                      <div class="course-details">
-                          <span><i class="fa fa-users"></i> Ages 9+</span>
-                          <span><i class="fa fa-level-up"></i> Intermediate</span>
-                      </div>
-                          <p>Got a great idea? This course teaches the basics of turning a passion into a digital business, from branding and web design to online marketing.</p>
-              </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div id="pricing" class="section">
-  <div class="container">
-    <div class="section-header text-center">
-      <h2>Pixel Pricing</h2>
-      <p class="lead">Simple, transparent rates — no hidden fees, just hands-on learning and lots of “aha!” moments.</p>
-    </div>
-    <div class="row">
-      <div class="col-md-3 col-sm-6">
-        <div class="course">
-          <h3>Drop-In Class</h3>
-          <div class="course-body">
-            <p><strong>$35 / class</strong></p>
-            <p>Perfect for trying something new — one 60-minute session, no commitment.</p>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-3 col-sm-6">
-        <div class="course">
-          <h3>4-Class Pack</h3>
-          <div class="course-body">
-            <p><strong>$120 ($30 each)</strong></p>
-            <p>A flexible option for busy families. Use your classes anytime within 2 months.</p>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-3 col-sm-6">
-        <div class="course">
-          <h3>Weekly Subscription</h3>
-          <div class="course-body">
-            <p><strong>$100 / month</strong></p>
-            <p>One class per week, billed monthly. Consistency = confidence!</p>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-3 col-sm-6">
-        <div class="course">
-          <h3>Private Tutoring</h3>
-          <div class="course-body">
-            <p><strong>$30 / hour</strong></p>
-            <p>1-on-1 sessions tailored to your child’s goals, available in tech or culinary science.</p>
-          </div>
-        </div>
-      </div>
-    </div>
+  <div class="credential">
+    <svg viewBox="0 0 24 22" aria-hidden="true">
+      <path fill="currentColor" d="M4 0h6v2h4V0h6v2h2v2h2v8h-2v2h-2v2h-2v2h-2v2h-2v2h-4v-2H8v-2H6v-2H4v-2H2v-2H0V4h2V2h2z"/>
+      <path fill="#ff6856" d="M4 2h6v2h4V2h6v2h2v8h-2v2h-2v2h-2v2h-2v2h-4v-2H8v-2H6v-2H4v-2H2V4h2z"/>
+      <path fill="#fffbf1" d="M4 5h3v2H4zM2 10h6V8h2V6h2v4h2v2h2v-2h6v2h-4v2h-2v2h-2v-2h-2v-2h-2v-1H9v1H2z"/>
+    </svg>
+    <div><h2>CPR and First Aid Certification</h2>
+    <p>I’m certified in CPR and first aid through the American Red Cross. My certification expires on <strong><time datetime="2028-06-24">June 24, 2028</time></strong>.</p></div>
   </div>
 </div>
-
-
-  <div id="contact" class="section">
-  <div class="container">
-    <div class="row">
-      <div class="section-header text-center">
-        <h2>Contact Us for Kids' Classes & Adult Culinary Services</h2>
-        <p class="lead">Get in touch to learn more about our courses or schedule a service.</p>
-      </div>
-    </div>
-    <div class="row contact-row">
-      <div class="col-md-6">
-        <div class="adult-offerings">
-          <h4>Contact Information</h4>
-          <p><i class="fa fa-phone"></i> <span id="phone"></span></p>
-          <p><i class="fa fa-envelope"></i> <a id="email" href="#">Contact Us</a></p>
-          <p><i class="fa fa-globe"></i> <a href="https://pixelandwhisk.com/" target="_blank"
-              rel="noreferrer noopener">pixelandwhisk.com</a></p>
-          <p><i class="fa-brands fa-staylinked"></i> <a href="https://www.linkedin.com/in/alenajd" target="_blank"
-              rel="noreferrer noopener">LinkedIn</a></p>
-          <p><i class="fa fa-map-marker"></i> San Francisco, CA</p>
-        </div>
-      </div>
-      <div class="col-md-6">
-        <div class="adult-offerings">
-          <h4>For Grown-Ups: The "Whisk" Experience</h4>
-          <p>Beyond our kids' programs, Alena offers a range of bespoke culinary services for adults. Perfect for busy professionals, special occasions, or anyone looking to elevate their home dining.</p>
-          <ul class="offerings-list">
-            <li><i class="fa fa-cutlery"></i> Private & Group Cooking Classes</li>
-            <li><i class="fa fa-calendar-check-o"></i> Weekly Meal Prep & Menu Planning</li>
-            <li><i class="fa fa-star"></i> Private Chef Services</li>
-            <li><i class="fa fa-glass"></i> Small Event & Dinner Party Catering</li>
-          </ul>
-        </div>
-      </div>
-      </div>
-  </div>
+</section>
+<section id="services" class="wrap">
+<h2><svg aria-hidden="true"><use href="#star"/></svg>More Ways I Can Help</h2>
+<div class="grid">
+<article id="organizing"><img alt="" src="organize.webp" width="764" height="508">
+<div><h3><button data-service="organizing">Organizing</button></h3><p>From a crowded closet to a whole kitchen, let’s make it easy to find things and put them back.</p></div></article>
+<article id="culinary"><img alt="" src="cook.webp" width="764" height="508">
+<div><h3><button data-service="culinary">Cooking &amp; Baking</button></h3><p>I prep weekly meals, cook private dinners, and work as a sous chef for events of all sizes.</p></div></article>
+<article id="events"><img alt="" src="event.webp" width="764" height="508">
+<div><h3><button data-service="events">Event Help</button></h3><p>I can manage the food, check in guests, serve drinks, and help with setup and cleanup.</p></div></article>
+<article id="courses"><img alt="" src="class.webp" width="764" height="508">
+<div><h3><button data-service="courses">Classes</button></h3><p>Try a private 45-minute intro for $20, or bring friends to a longer class and split the cost.</p></div></article>
 </div>
-
-  <footer id="footer" class="section">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-6">
-          <p>&copy; 2025 Pixel & Whisk. All rights reserved.</p>
-        </div>
-        <div class="col-md-6 text-right">
-          <ul class="footer-menu">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#courses">Kids' Courses</a></li>
-            <li><a href="culinary.html">Culinary</a></li>
-            <li><a href="#">Back to Top</a></li>
-          </ul>
-        </div>
+</section>
+<section id="classes" class="wrap" aria-labelledby="group-heading" tabindex="-1">
+  <div class="class-setup">
+    <h2 id="group-heading">Bring a Friend. Pay Less.</h2>
+    <p>Come solo or bring up to five friends. Split one class fee equally, and everyone pays less as your group grows.</p>
+    <label for="subject">Class Topic</label>
+    <select id="subject">
+      <option>Coding &amp; Games</option>
+      <option>Cooking &amp; Baking</option>
+      <option>Science &amp; Making</option>
+    </select>
+    <p id="cooking-tip" hidden>I have plenty of cooking projects that fit into an hour. For favorites like pizza and pretzels, I recommend 90 or 120 minutes so we have time to prep the dough, shape it, and bake together. For baking projects, we’ll use your oven.</p>
+    <fieldset class="sessions">
+      <legend>Session Length</legend>
+      <div id="lengths"></div>
+    </fieldset>
+    <div class="group-size">
+      <span id="group-label">Group Size</span>
+      <div role="group" aria-labelledby="group-label" class="counter">
+        <button id="minus" aria-label="Remove One Student">−</button>
+        <strong id="headcount">2 Students</strong>
+        <button id="plus" aria-label="Add One Student">+</button>
       </div>
     </div>
-  </footer>
-
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
-
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js" integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>
-<script src="js/main.js"></script>
-
-  <script>
-    $(window).on('load', function() {
-      // Loop through each separate row of courses
-      $('#courses-wrapper .row').each(function() {
-        var maxHeight = 0;
-        // Find all the cards in the current row and get the height of the tallest one
-        $(this).find('.course').each(function() {
-          if ($(this).outerHeight() > maxHeight) {
-            maxHeight = $(this).outerHeight();
-          }
-        });
-        // Set all cards in that row to the height of the tallest one
-        $(this).find('.course').css('height', maxHeight + 'px');
-      });
-    });
-  </script>
-  </body>
-
+    <button class="under" data-service="courses">View Class Topics &amp; Ages</button>
+  </div>
+  <div class="estimate">
+    <div id="park" aria-hidden="true"></div>
+    <div class="quote">
+      <div aria-live="polite" aria-atomic="true">
+        <p class="price"><strong id="share"></strong> per student</p>
+        <p id="breakdown"></p><p id="extras">Materials and ingredients are extra.</p>
+      </div>
+      <button class="btn" id="request-group" data-inquiry="Classes">Request This Class</button>
+    </div>
+  </div>
+  <aside class="private-intro" aria-labelledby="intro-title">
+    <div>
+      <h3 id="intro-title">New to Pixel &amp; Whisk?</h3>
+      <p id="intro-offer">New students can try one private 45-minute lesson for $20.</p>
+    </div>
+    <button class="btn" data-inquiry="Private Intro">Request a Private Intro</button>
+  </aside>
+  <details class="terms">
+    <summary>Pricing, Supplies &amp; Payment</summary>
+    <p>Everyone in your group shares the same fee, regardless of who signed up first. Estimates round up to the nearest cent. The group pays one fixed total.</p>
+    <p>Each group fee includes 30 minutes of prep and cleanup in addition to your class time. I quote extra prep and cleanup at $40/hour, plus any materials or ingredients, before you commit.</p>
+    <p>I’ll confirm the date, group size, and total by email. Payment is due before class. If someone drops out, the group fee stays the same.</p>
+  </details>
+</section>
+<section class="about" id="about">
+<div class="wrap bio">
+<img src="alena.webp" alt="Alena Davis in her kitchen" width="620" height="620" loading="lazy">
+<div><h2>Hi, I’m Alena!</h2>
+<p>I’m a San Francisco software engineer, teacher, and cook. Before I got into software, I worked in hospitality in Italy. I still love the moment a roomful of guests sits down and the host actually gets to join them.</p>
+<p>Whether we’re sorting out a Wi-Fi problem or making pasta together, I’ll walk you through as much or as little as you like.</p>
+<div class="bio-links"><a href="portfolio/">View My Portfolio</a><a href="https://www.taskrabbit.com/profile/alena-d" target="_blank" rel="noopener">Read My Taskrabbit Reviews</a><a href="https://www.linkedin.com/in/alenajd/" target="_blank" rel="noopener">Find Me on LinkedIn</a></div></div>
+</div>
+</section>
+<section id="contact" class="wrap reach">
+<div><h2>What Can I Help With?</h2><p>Tell me what you need, where you’re located, and when you’re available.</p>
+<a href="mailto:hello@pixelandwhisk.com">hello@pixelandwhisk.com</a> <a href="tel:+14155801574">(415) 580-1574</a></div>
+<button class="btn" data-inquiry=""><svg aria-hidden="true"><use href="#mail"/></svg>Get in Touch</button>
+</section>
+</main>
+<footer><div class="wrap"><small>© 2026 Pixel &amp; Whisk</small><a href="#about">About</a><a href="#top">Back to Top</a></div></footer>
+<dialog aria-labelledby="dialog-title">
+<button aria-label="Close" class="close" autofocus>×</button>
+<div id="info"></div>
+<section id="inquiry" hidden>
+<h2 id="form-title">Get in Touch</h2>
+<p>Send me a few details and I’ll get back to you about availability and pricing.</p>
+<form>
+<label for="service">What Do You Need?</label>
+<select id="service"><option>General Inquiry</option><option>Home Tech Help</option><option>Organizing</option><option>Cooking &amp; Baking</option><option>Sous Chef Services</option><option>Event Help</option><option>Classes</option><option>Private Intro</option></select>
+<div id="request-summary" hidden><p></p><button type="button" class="under" data-plan="">Adjust Class Details</button></div>
+<label for="note">Tell Me a Little More</label>
+<textarea id="note" rows="4" maxlength="800" placeholder="What’s going on? Include your neighborhood and preferred dates."></textarea>
+<p id="cost"></p>
+<button type="submit" class="btn"><svg aria-hidden="true"><use href="#mail"/></svg>Open Email Draft</button>
+<p class="hint">Review and send in your email app, or reach me directly at <a href="mailto:hello@pixelandwhisk.com">hello@pixelandwhisk.com</a>.</p>
+<button type="button" class="under" id="copy" aria-live="polite">Copy Email Address</button>
+</form></section>
+</dialog>
+</body>
 </html>
